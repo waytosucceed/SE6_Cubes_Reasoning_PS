@@ -1,0 +1,233 @@
+{
+  "heading": "Cubes Reasoning",
+  "topics": [
+    {
+        "heading": "Cubes Reasoning",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A cube is painted red on all six faces and then cut into 343 small cubes (7×7×7).<br>How many cubes are not painted on any face?"],
+    "options": [
+      { "text": "125" },
+      { "text": "64" },
+      { "text": "25" },
+      { "text": "216" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["A cube is painted green on all six faces and then cut into 512 small cubes (8×8×8).<br>How many cubes have no paint on any face?"],
+    "options": [
+      { "text": "64" },
+      { "text": "125" },
+      { "text": "216" },
+      { "text": "343" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["A cube is painted blue on all faces; it is cut into 216 cubes of equal size. How many cubes are painted on one face only?"],
+    "options": [
+      { "text": "54" },
+      { "text": "72" },
+      { "text": "96" },
+      { "text": "108" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["A cube is coloured orange on one face, pink on the opposite face, brown on one face and silver on a face adjacent to the brown face. The other two faces are left uncoloured. It is then cut into 216 smaller cubes. How many cubes have at least one face coloured pink?"],
+    "options": [
+      { "text": "1" },
+      { "text": "9" },
+      { "text": "36" },
+      { "text": "25" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["A cube is coloured orange on one face, pink on the opposite face, brown on one face and silver on a face adjacent to the brown face. The other two faces are left uncoloured. It is then cut into 216 smaller cubes. How many cubes have all the faces uncoloured?"],
+    "options": [
+      { "text": "64" },
+      { "text": "100" },
+      { "text": "27" },
+      { "text": "48" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["A cube is coloured orange on one face, pink on the opposite face, brown on one face and silver on a face adjacent to the brown face. The other two faces are left uncoloured. It is then cut into 216 smaller cubes. How many cubes are coloured orange on one face and have the remaining faces uncoloured?"],
+    "options": [
+      { "text": "25" },
+      { "text": "16" },
+      { "text": "12" },
+      { "text": "20" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["A cube is coloured orange on one face, pink on the opposite face, brown on one face and silver on a face adjacent to the brown face. The other two faces are left uncoloured. It is then cut into 216 smaller cubes. How many cubes have one coloured silver on one face, orange or pink on another face and have four uncoloured faces?"],
+    "options": [
+      { "text": "8" },
+      { "text": "10" },
+      { "text": "12" },
+      { "text": "14" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["The length of each side of a cube is 6 cm. The outer border of width 1 cm is painted yellow on each side and the remaining space enclosed by this 1 cm path is painted pink. This cube is cut into 216 cubes of each side 1 cm. How many cubes have all the faces uncoloured?"],
+    "options": [
+      { "text": "64" },
+      { "text": "27" },
+      { "text": "18" },
+      { "text": "9" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["The length of each side of a cube is 6 cm. The outer border of width 1 cm is painted yellow on each side and the remaining space enclosed by this 1 cm path is painted pink. This cube is cut into 216 cubes of each side 1 cm. How many cubes have three faces coloured yellow?"],
+    "options": [
+      { "text": "8" },
+      { "text": "6" },
+      { "text": "4" },
+      { "text": "10" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["The length of each side of a cube is 6 cm. The outer border of width 1 cm is painted yellow on each side and the remaining space enclosed by this 1 cm path is painted pink. This cube is cut into 216 cubes of each side 1 cm. How many cubes have at least two faces coloured yellow?"],
+    "options": [
+      { "text": "24" },
+      { "text": "56" },
+      { "text": "48" },
+      { "text": "36" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["The length of each side of a cube is 6 cm. The outer border of width 1 cm is painted yellow on each side and the remaining space enclosed by this 1 cm path is painted pink. This cube is cut into 216 cubes of each side 1 cm. How many cubes have one face pink and an adjacent face yellow?"],
+    "options": [
+      { "text": "0" },
+      { "text": "2" },
+      { "text": "4" },
+      { "text": "6" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["The length of each side of a cube is 6 cm. The outer border of width 1 cm is painted yellow on each side and the remaining space enclosed by this 1 cm path is painted pink. This cube is cut into 216 cubes of each side 1 cm. How many cubes have at least one face coloured?"],
+    "options": [
+      { "text": "152" },
+      { "text": "102" },
+      { "text": "64" },
+      { "text": "200" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["A cube is coloured orange on one face, pink on the opposite face, brown on one face and silver on a face adjacent to the brown face. The other two faces are left uncoloured. It is then cut into 216 smaller cubes. How many cubes have at least two faces coloured?"],
+    "options": [
+      { "text": "24" },
+      { "text": "26" },
+      { "text": "21" },
+      { "text": "30" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["A cube is painted pink on all faces and cut into 1000 cubes (10×10×10).<br>How many cubes have no paint?"],
+    "options": [
+      { "text": "216" },
+      { "text": "343" },
+      { "text": "512" },
+      { "text": "729" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["A cube is painted silver on all its faces and cut into 1331 cubes (11×11×11).<br>How many cubes are unpainted?"],
+    "options": [
+      { "text": "343" },
+      { "text": "512" },
+      { "text": "729" },
+      { "text": "1000" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": ["A cube is painted yellow on all six faces and cut into 729 cubes (9×9×9).<br>How many cubes are not painted at all?"],
+    "options": [
+      { "text": "125" },
+      { "text": "343" },
+      { "text": "512" },
+      { "text": "729" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["The minimum number of colours required to paint all the sides of a cube so that no two faces sharing an edge have the same colour is"],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "6" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["A cube is painted using three colours such that each pair of opposite faces has the same colour. What is the maximum number of faces that can share a single colour?"],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "6" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": ["A cube is painted red on three faces that meet at one corner. The remaining three faces are left uncoloured. When the cube is cut into 27 smaller cubes, how many of the smaller cubes will have exactly two red faces?"],
+    "options": [
+      { "text": "3" },
+      { "text": "5" },
+      { "text": "9" },
+      { "text": "6" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": ["A cube is painted on all six faces. It is then cut into 64 smaller cubes. How many of the smaller cubes will have exactly one painted face?"],
+    "options": [
+      { "text": "16" },
+      { "text": "20" },
+      { "text": "24" },
+      { "text": "48" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+      }
+  ]
+}
